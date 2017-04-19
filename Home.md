@@ -1,13 +1,9 @@
 Welcome to the seedbox-from-scratch wiki!
 
-FAQ
+[A Better .rtorrent.rc File] (https://github.com/dannyti/sboxsetup/wiki/A-Better-.rtorrent.rc-File)
 
-A Better .rtorrent.rc File
+[To get best out of Server with 1Gbps+ speeds ? Read here.]https://fasterdata.es.net/host-tuning/linux/
 
-Setup Plex Media Server
+[Nice Tutorial on rTorrent]https://wiki.archlinux.org/index.php/RTorrent
 
-To get best out of Server with 1Gbps+ speeds ? Read here.
-
-Nice Tutorial on rTorrent
-
-Another Tutorial on rtorrent
+[Another Tutorial on rtorrent]https://wiki.gentoo.org/wiki/RTorrent
