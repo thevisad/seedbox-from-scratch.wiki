@@ -7,15 +7,19 @@ After you have installed Plex, open your web browser and point to http:/Your-Web
 http://Your-WebServer-IP:32400/web
 Step 1:Sign UP before Login 
 After you have access to the web interface of Plex Media Server make sure to Sign Up and set your username email ID and Password to login as.
+(http://i.imgur.com/WUcRzGp.png)
 
 Plex Sign In
 
 Step 2: Enter Your Pin to Secure Your Plex Media Home User
+(http://i.imgur.com/AEDa4dv.png)
+
 
 Plex User Pin
 
 Now you have successfully configured your user under Plex Home Media.
 
+(http://i.imgur.com/dR0U5uv.png)
 Welcome To Plex
 
 Open UP Plex Web App to the internet
