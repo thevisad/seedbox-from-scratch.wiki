@@ -2,5 +2,5 @@ This script can me manually run by the root user or someone in the sudo group an
 
 A config file will be dumped to the users private folder named rutorrent.txt 
 
--u username 
--h hostname to configure this under (should be the same as the seedbox was configured)
+* -u username 
+* -h hostname to configure this under (should be the same as the seedbox was configured)
