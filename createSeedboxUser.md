@@ -1,1 +1,1 @@
-createSeedboxUser <username> <password>
+createSeedboxUser $username$ $password$
