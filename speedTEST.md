@@ -1,0 +1,1 @@
+This script will cause a speed test to occur, it is used on the web system to provide details for the user.
