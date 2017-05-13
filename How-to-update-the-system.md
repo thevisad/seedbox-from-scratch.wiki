@@ -1,3 +1,5 @@
+* These update instructions are only for the SBS Mod 2 version. 
+
 Execute the following on your server to download the latest build and push to the install location. Do **not** run this inside the /etc/seedbox-from-scratch as you will wipe our your data. 
 
 
