@@ -3,7 +3,7 @@ Execute the following on your server to download the latest build and push to th
 
 cd /opt/seedbox-from-scratch
 
-sudo git reset --hard
+sudo git reset --hard (this only needs to be done if you have editted any scripts_
 
 sudo git pull 
 
