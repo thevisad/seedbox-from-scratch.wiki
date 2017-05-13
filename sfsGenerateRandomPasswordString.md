@@ -1,0 +1,1 @@
+This script returns a random 32 digit alpha numeric password. This is used in the data saving scripts to generate on the fly encryption schemes to store sensitive temporary data and for user password generation. Usage is simply the script name. 
