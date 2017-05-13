@@ -1,4 +1,4 @@
-Welcome to the seedbox-from-scratch wiki!
+Welcome to the SBS Mod 2 wiki! The others are only a pale comparison. 
 
 [A Better .rtorrent.rc File] (https://github.com/dannyti/sboxsetup/wiki/A-Better-.rtorrent.rc-File)
 
