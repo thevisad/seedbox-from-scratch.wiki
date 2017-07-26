@@ -14,3 +14,10 @@ cd seedbox-from-scratch
 *All scripts should be executable by default, if there is any issue with them you can run ( sudo chmod +x /opt/seedbox-from-scratch/updateExecutables )
 
 sudo ./seedbox-from-scratch.sh
+
+
+
+Warning, if using OVH make sure to expand the root / for the entire disk and remove the /home folder otherwise you will run out of space for your docker containers. 
+!(https://puu.sh/wTF5d.png)
+!(https://puu.sh/wTF6N.png)
+!(https://puu.sh/wTF6b.png)
