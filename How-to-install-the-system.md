@@ -18,6 +18,6 @@ sudo ./seedbox-from-scratch.sh
 
 
 Warning, if using OVH make sure to expand the root / for the entire disk and remove the /home folder otherwise you will run out of space for your docker containers. 
-!(https://puu.sh/wTF5d.png)
-!(https://puu.sh/wTF6N.png)
-!(https://puu.sh/wTF6b.png)
+![Install step 1](https://puu.sh/wTF5d.png)
+![Install step 2](https://puu.sh/wTF6N.png)
+![Install step 3](https://puu.sh/wTF6b.png)
