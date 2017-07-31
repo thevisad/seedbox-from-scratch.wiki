@@ -1,4 +1,4 @@
-All Seedbox users will use the same path, these are the locations for various services on the machine. 
+All Seedbox users will use the same path, these are the locations for various services on the machine. You can create folders under these to further break down the file structure. Note these are the automated paths the system uses while building the environment, any other folders must be manually configured and are not supported. 
 
 Seedbox Folder Structure
 
