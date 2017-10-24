@@ -1,3 +1,5 @@
+This could affect both the cron update system which downloads and updates the scripting system and the web update system that allows users to update the docker containers.
+
 Several lines need to be in the /etc/sudoers file to allow the www-data service to be able to execute the seedbox commands to update the scripts. The bash command below will add the commands to the sudoers file or you may edit it by using visudo and manually inserting the commands.
 
 visudo edit
