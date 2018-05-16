@@ -6,7 +6,7 @@ These instructions assume that you are working from a fresh install of the softw
 ***
 
 Using a SSH client, like PuTTY log into your server and issue the following commands. 
-
+***
 #sudo apt-get install -y git
 
 #cd /opt
@@ -16,7 +16,7 @@ Using a SSH client, like PuTTY log into your server and issue the following comm
 #cd seedbox-from-scratch
 
 #sudo ./seedbox-from-scratch.sh
-
+***
 
 
 Warning, if using OVH make sure to expand the root / for the entire disk and remove the /home folder otherwise you will run out of space for your docker containers. 
