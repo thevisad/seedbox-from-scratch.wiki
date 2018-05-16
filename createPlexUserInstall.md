@@ -6,5 +6,6 @@ A config file will be dumped to the users private folder named servicename.servi
 
 Plex has an additional requirement of 
 
-* -pp the plex password used to connect the container plex server to plex.tv
-* -pu the plex user used to connect the container plex server to plex.tv
+* -pt the plex token for your account. 
+
+https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/
