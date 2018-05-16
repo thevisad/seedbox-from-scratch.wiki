@@ -1,19 +1,21 @@
 Download the repository using the following commands on your server. Do not download this to /etc since it will remove any seedbox folders located there causing the script to fail during the copying process.
 
-You need to have a Fresh "blank" server installation.
-After that log into your box using a SSH client, like PuTTY and then type the following command.
 
-sudo apt-get install -y git
+These instructions assume that you are working from a fresh install of the software. 
 
-cd /opt
+***
 
-sudo git clone https://github.com/thevisad/seedbox-from-scratch
+Using a SSH client, like PuTTY log into your server and issue the following commands. 
 
-cd seedbox-from-scratch
+#sudo apt-get install -y git
 
-*All scripts should be executable by default, if there is any issue with them you can run ( sudo chmod +x /opt/seedbox-from-scratch/updateExecutables )
+#cd /opt
 
-sudo ./seedbox-from-scratch.sh
+#sudo git clone https://github.com/thevisad/seedbox-from-scratch
+
+#cd seedbox-from-scratch
+
+#sudo ./seedbox-from-scratch.sh
 
 
 
