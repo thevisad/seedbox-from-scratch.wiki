@@ -14,6 +14,8 @@ sudo git clone https://github.com/thevisad/seedbox-from-scratch
 cd seedbox-from-scratch
 
 sudo ./seedbox-from-scratch.sh
+![SeedBoxFromScratchTestServer](https://puu.sh/AnaKx/53e372f61c.png)
+
 ***
 
 
