@@ -4,7 +4,7 @@ A config file will be dumped to the users private folder named servicename.servi
 
 * -u username (should be a user that is configured under the seedbox system. 
 
-MySQL Script has an additional requirement of 
+MySQL Script (deprecated) has an additional requirement of 
 
 * -rp root password to configure the server with
 * -rb Rebuild server - tear down and destroy the old server configs, databases and data
