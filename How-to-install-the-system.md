@@ -14,10 +14,12 @@ sudo git clone https://github.com/thevisad/seedbox-from-scratch
 cd seedbox-from-scratch
 
 sudo ./seedbox-from-scratch.sh
-![SeedBoxFromScratchTestServer](https://puu.sh/AnaKx/53e372f61c.png)
+![SeedBoxFromScratchTestServer Install started](https://puu.sh/AnaKx/53e372f61c.png)
 
 
 Answer the install questions that come up about your admin username, password, whether you want the box services installed and the service ports. Make sure to write these ports down, once the script finishes the server will reboot and activate the services on these new ports. 
+
+![SeedBoxFromScratchTestServer Install Done](https://puu.sh/AnaXh/142a364fef.png)
 
 ***
 
