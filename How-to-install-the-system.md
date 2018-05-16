@@ -5,15 +5,15 @@ These instructions assume that you are working from a fresh install of the softw
 
 Using a SSH client, like PuTTY log into your server and issue the following commands. 
 ***
-#sudo apt-get install -y git
+sudo apt-get install -y git
 
-#cd /opt
+cd /opt
 
-#sudo git clone https://github.com/thevisad/seedbox-from-scratch
+sudo git clone https://github.com/thevisad/seedbox-from-scratch
 
-#cd seedbox-from-scratch
+cd seedbox-from-scratch
 
-#sudo ./seedbox-from-scratch.sh
+sudo ./seedbox-from-scratch.sh
 ***
 
 
