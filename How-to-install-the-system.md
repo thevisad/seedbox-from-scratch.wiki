@@ -3,8 +3,6 @@ Download the repository using the following commands on your server. Do not down
 
 These instructions assume that you are working from a fresh install of the software. 
 
-***
-
 Using a SSH client, like PuTTY log into your server and issue the following commands. 
 ***
 #sudo apt-get install -y git
