@@ -10,7 +10,7 @@ Using git, clone the new repository to /opt/seedbox-from-scratch
 1. cd /opt
 2. sudo rm -rf /opt/seedbox-from-scratch
 3. sudo git clone https://github.com/thevisad/seedbox-from-scratch
+4. Execute /etc/seedbox-from-scratch/updateSeedboxToVersion2
+5. Execute /etc/seedbox-from-scratch/updateSeedboxUsers
 
-Execute the file /opt/updateSeedBoxServices to upgrade from another version of the seedbox to the latest version. 
-
-This will update all of the scripts on the machine to the latest version. 
+Your server should now be up to date and you can now access your private services page at https://yourserveriphere/private logging in with your original username and password. 
