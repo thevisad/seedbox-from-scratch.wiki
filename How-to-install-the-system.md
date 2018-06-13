@@ -32,7 +32,8 @@ Clicking on the User details page will provide the user a list of all services i
 ***
 
 
-Warning, if using OVH make sure to expand the root / for the entire disk and remove the /home folder otherwise you will run out of space for your docker containers. 
+Warning, if using OVH make sure to expand the root / for the entire disk and remove the /home folder otherwise you will run out of space for your docker containers. If you failed to do this or wish to use the default drive configuration at OVH, then do the following. [OVH Install correction](https://github.com/thevisad/seedbox-from-scratch/wiki/OMG!-My-OVH-server-says-the-root-drive-is-full!)
+
 ![Install step 1](https://puu.sh/wTF5d.png)
 ![Install step 2](https://puu.sh/wTF6N.png)
 ![Install step 3](https://puu.sh/wTF6b.png)
