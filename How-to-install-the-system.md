@@ -25,6 +25,9 @@ Answer the install questions that come up about your admin username, password, w
 Once the server finishes rebooting you can install your user services on the machine. 
 ![SeedBoxFromScratchTestServer Service Install Page](https://puu.sh/Anb2p/33e86e585e.png)
 
+Clicking on the User details page will provide the user a list of all services installed on the machine. 
+![SeedBoxFromScratchTestServer User Details Page](https://puu.sh/AEGlC/5aaf5515fc.png)
+
 
 ***
 
